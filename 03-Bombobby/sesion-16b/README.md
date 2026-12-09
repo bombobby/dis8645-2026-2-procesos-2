@@ -31,7 +31,7 @@ flowchart TD
     L --> M
     J -- No --> M{"<b>¿Terminó el audio de<br/>la vejez de Giliano?</b>"}
 
-    M -- Sí --> N["<b>Latido lento</b><br/>Silencio y llanto de guagua<br/>El encoder vuelve a la primera etapa"]
+    M -- Sí --> N["<b>El encoder sigue avanzando</b>"El encoder vuelve a la primera etapa"]
     N --> E
     M -- No --> O{"<b>¿Botón 1 con<br/>presión corta?</b>"}
 
