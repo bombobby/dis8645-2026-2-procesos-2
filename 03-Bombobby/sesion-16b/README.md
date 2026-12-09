@@ -211,62 +211,6 @@ flowchart TD
 El proyecto se trabajó con Claude (Anthropic) como apoyo en una conversación larga, en la que se le fue explicando la idea y los avances del grupo. La idea, los personajes, los sonidos y el armado físico fueron decisiones del grupo. Claude ayudó a explorar opciones, ordenar la información, escribir y probar código y resolver dudas de electrónica y carcasa.
 
 <details>
-<summary><b>Búsqueda de la idea inicial</b></summary>
-
-> "para un ramo de programación me están pidiendo de proyecto trabajar con parlantes y la libertad de crear lo que sea a base de eso, dame algunas ideas"
-
-> "tenemos una idea de trabajar con las temperaturas, ¿Cómo suena el día? [...] ¿tú crees que se podría hacer con una raspberry pi pico?"
-
-> "tengo otra idea, es como la vida promedio de una persona chilena, como que sea muy experiencia sonora desde la nostalgia y recuerdo [...] pero no sé cómo profundizar en la idea y que sea interactiva"
-
-**Respuesta de Claude:** Dio una lista de ideas con sensores, pantallas y botones. Sobre la idea de las temperaturas, dijo que era posible con una Pico W y sugirió usar la temperatura para definir el tono y no la amplitud. Para la idea de la vida chilena propuso una perilla como línea de tiempo, botones como capas de sonido, un efecto de "nitidez del recuerdo" y el uso de bancos de sonido libres.
-
-**Decisión del grupo:** Elegimos la idea de la vida de personas chilenas y la desarrollamos con nuestros propios personajes y ajustes.
-
-</details>
-
-<details>
-<summary><b>Personajes y comprensión del público</b></summary>
-
-> "esta es como una idea de personajes" (se adjuntó el archivo con los cuatro personajes)
-
-> "pero tú crees que esto lo puede entender a la sencilla una persona de público?"
-
-> "sabes que decidimos que la gente no se cruce porque confunde a la experiencia"
-
-**Respuesta de Claude:** Ordenó las etapas de cada personaje en una línea de tiempo y propuso que la perilla recorriera años calendario. Reconoció que, tal como estaba, el público podría no entender el proyecto. Recomendó simplificar los controles, hacer que la pantalla explique lo que ocurre, dejar una placa con instrucciones en la carcasa y probar la radio con personas que no conocieran el proyecto.
-
-**Decisión del grupo:** Los personajes y sus historias son del grupo. Descartamos los encuentros entre personajes y dejamos que cada persona recorra una vida a su gusto.
-
-</details>
-
-<details>
-<summary><b>Referentes</b></summary>
-
-> "con todo este proyecto tienes idea de algún referente de lenguaje?"
-
-> "[lista de 10 referentes] ¿qué rescatamos de estos 10 referentes para el proyecto?"
-
-**Respuesta de Claude:** Buscó en la web referentes internacionales y chilenos de sonido y memoria, y los usamos como punto de partida. Después el grupo aportó su propia lista de 10 referentes, y Claude armó una tabla con lo que se rescata de cada uno y cómo se traduce al proyecto. Aclaró que había que verificar algunas atribuciones antes de citarlas.
-
-**Decisión del grupo:** La selección final y la bibliografía del informe las revisamos nosotras. [Completar: cómo se verificaron las fuentes.]
-
-</details>
-
-<details>
-<summary><b>Materiales y organización del trabajo</b></summary>
-
-> "me podrías hacer un bill of materials sobre este proyecto" / "en lenguaje readme"
-
-> "tengo una semana para hacer este proyecto, ¿cómo me recomiendas organizarme con mi grupo de 4?"
-
-**Respuesta de Claude:** Armó la lista de materiales con precios estimados, avisando que no verificó precios ni enlaces. Para la semana propuso un reparto de roles (electrónica, código, audio y carcasa), un cronograma y un alcance mínimo.
-
-**Decisión del grupo:** Los componentes se compraron según nuestro diseño final, que cambió respecto a la primera lista (por ejemplo, 2 módulos DFPlayer en vez de 4). [Completar: confirmar precios finales.]
-
-</details>
-
-<details>
 <summary><b>Ordenar los audios de cada personaje</b></summary>
 
 > "te pedí ayuda para ordenar las ideas de audio para cada personaje"
@@ -275,7 +219,7 @@ El proyecto se trabajó con Claude (Anthropic) como apoyo en una conversación l
 
 **Respuesta de Claude:** Ordenó los sonidos que el grupo ya había definido por personaje, etapa y capa (casa, escuela/trabajo y país) y marcó lo que faltaba. Movió algunos sonidos entre categorías y propuso ideas para los huecos. Pidió confirmar los cambios.
 
-**Decisión del grupo:** Revisamos y elegimos los sonidos. [Completar: de dónde salieron los audios finales (grabación propia, bancos libres, etc.).]
+**Decisión del grupo:** Revisamos y elegimos los sonidos. Estos salieron de videos de YouTube que fueron convertidos a archivos mp3, de freesound.org y audiomapa
 
 </details>
 
@@ -284,7 +228,7 @@ El proyecto se trabajó con Claude (Anthropic) como apoyo en una conversación l
 
 > "si el lenguaje de todo este proyecto es C++"
 
-> "yo no entiendo nada de conexiones, ¿podrías hacerme un esquema o dibujo de esto?"
+> "¿podrías hacerme un esquema o dibujo de las conexiones?"
 
 **Respuesta de Claude:** Orientó el trabajo hacia C++ con el SDK de la Raspberry Pi Pico 2 W en VS Code y dejó un proyecto de prueba listo para compilar. Explicó cómo funciona la protoboard y entregó tablas de conexión paso a paso entre la Pico, el DFPlayer, la pantalla, el encoder y los botones.
 
@@ -306,19 +250,6 @@ El proyecto se trabajó con Claude (Anthropic) como apoyo en una conversación l
 </details>
 
 <details>
-<summary><b>Carcasa</b></summary>
-
-> "me recomiendas hacer una carcasa de madera?" / "este es mi moodboard"
-
-> "ya no haremos la idea de esquinas curveadas al interior, solo haremos un marco [...] ¿me recomiendas hacer un rectángulo con tarugos y de ahí curvear las esquinas?"
-
-**Respuesta de Claude:** Sugirió medidas aproximadas (30 × 18 × 12 cm), propuso tres distribuciones de los controles según nuestro moodboard y explicó con dibujos cómo cortar el marco de madera.
-
-**Decisión del grupo:** El diseño final, los materiales y la construcción de la carcasa son nuestros.
-
-</details>
-
-<details>
 <summary><b>Estructura del código y proceso de programación</b></summary>
 
 > "dime todo el proceso para hacer el código de todo el proyecto, ya tenemos los audios y todos los materiales"
@@ -327,7 +258,7 @@ El proyecto se trabajó con Claude (Anthropic) como apoyo en una conversación l
 
 **Respuesta de Claude:** Propuso programar por etapas, probando cada pieza sola antes de juntarlas: controles, audio con dos módulos, datos, lógica y pantalla. Con las clases que definió el grupo generó el proyecto, incluidas las clases Boton, Perilla, Pantalla, Parlante y Encoder, y fue entregando versiones en carpetas comprimidas.
 
-**Decisión del grupo:** Definimos la estructura de clases y probamos y cargamos el código en la Pico. [Completar: qué parte entendimos, modificamos o reescribimos.]
+**Decisión del grupo:** Definimos la estructura de clases y probamos y cargamos el código en la Pico.
 
 </details>
 
